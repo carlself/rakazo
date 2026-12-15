@@ -220,6 +220,8 @@ msgid "{0} of {1} left"
 msgstr "剩餘 {0}（共 {1}）"
 
 #. placeholder {0}: entry.label
+#. placeholder {0}: titles[role]
+#: apps/web/src/pages/model-settings/media-model-settings.tsx
 #: apps/web/src/pages/settings/OrganizationModelsSettings.tsx
 msgid "{0} options"
 msgstr "{0} 選項"
@@ -597,6 +599,10 @@ msgstr "{name}（無法讀取）"
 #: apps/web/src/pages/settings/UsageSettingsPanel.tsx
 msgid "{name} (deleted)"
 msgstr "{name}（已刪除）"
+
+#: packages/i18n/src/computer-usage.ts
+msgid "{name} (experimental)"
+msgstr ""
 
 #: apps/mobile/lib/thread/send/thread-attachments.ts
 msgid "{name} (max {count} attachments)"
@@ -1228,6 +1234,11 @@ msgstr "存取權杖（選填）"
 
 #. js-lingui-explicit-id
 #: packages/i18n/src/avatar-messages.ts
+msgid "Accessories"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: packages/i18n/src/avatar-messages.ts
 msgid "Accessory"
 msgstr "配件"
 
@@ -1842,6 +1853,7 @@ msgstr "在此空間允許"
 msgid "Allow microphone access in your device or browser settings."
 msgstr "請在裝置或瀏覽器設定中允許存取麥克風。"
 
+#: apps/mobile/lib/calls/live-voice-client.ts
 #: apps/mobile/lib/voice/voice-clip.ts
 msgid "Allow microphone access to call a bot."
 msgstr "請允許使用麥克風，以便與機器人通話。"
@@ -1852,6 +1864,7 @@ msgstr "允許存取麥克風以進行聽寫。"
 
 #: apps/mobile/lib/cards/ask-action-label.ts
 #: apps/web/src/components/messages/AskCard.tsx
+#: apps/web/src/pages/shell/point-ask/point-live.tsx
 msgid "Allow once"
 msgstr "允許一次"
 
@@ -2495,6 +2508,7 @@ msgstr "不在家"
 #: apps/web/src/pages/settings/SettingsOverlay.tsx
 #: apps/web/src/pages/shell/bots/agent-import.tsx
 #: apps/web/src/pages/shell/bots/bot-panel.tsx
+#: apps/web/src/pages/shell/point-ask/point-live.tsx
 #: apps/web/src/pages/space/Artifacts.tsx
 #: apps/web/src/pages/space/Board.tsx
 #: apps/web/src/pages/space/Calendar.tsx
@@ -2725,6 +2739,7 @@ msgid "Bot memory"
 msgstr "機器人記憶"
 
 #: apps/mobile/components/settings/space-bots-model.tsx
+#: apps/web/src/pages/model-settings/models-in-use.tsx
 msgid "Bot models"
 msgstr "機器人模型"
 
@@ -3122,6 +3137,7 @@ msgstr "無法讀取影像"
 #: apps/web/src/pages/shell/bots/memory-suggestions-section.tsx
 #: apps/web/src/pages/shell/chat/image-markup.tsx
 #: apps/web/src/pages/shell/create-delete-dialogs.tsx
+#: apps/web/src/pages/shell/point-ask/point-live.tsx
 #: apps/web/src/pages/space/Calendar.tsx
 #: apps/web/src/pages/space/collection-dialogs.tsx
 #: apps/web/src/pages/space/KnowledgeSection.tsx
@@ -3273,6 +3289,10 @@ msgstr "更換伺服器"
 #: apps/web/src/pages/shell/sidebar/sidebar-footer.tsx
 msgid "Changelog"
 msgstr "更新記錄"
+
+#: packages/i18n/src/computer-usage.ts
+msgid "Changes apply the next time the computer starts. Optional browsers download on first use and have separate sign-ins."
+msgstr ""
 
 #: apps/web/src/pages/settings/AccountSettingsOverlay.tsx
 msgid "Changing…"
@@ -3449,7 +3469,6 @@ msgstr "選擇機器人形狀和顏色，或上傳圖片"
 
 #: apps/mobile/app/(settings)/models.tsx
 #: apps/mobile/components/models/compatible-endpoint-form.tsx
-#: apps/mobile/components/models/media-model-settings.tsx
 #: apps/mobile/lib/composer/composer-model.ts
 #: apps/web/src/components/models/FoundModelPicker.tsx
 #: apps/web/src/pages/model-settings/compatible-model-fields.tsx
@@ -3459,6 +3478,7 @@ msgstr "選擇機器人形狀和顏色，或上傳圖片"
 msgid "Choose a model"
 msgstr "選擇模型"
 
+#: apps/mobile/app/(settings)/models.tsx
 #: apps/web/src/pages/model-settings/ModelSettingsOverlay.tsx
 msgid "Choose a model that can see the screen"
 msgstr "選擇能看見螢幕的模型"
@@ -3636,6 +3656,11 @@ msgstr "清除搜尋"
 #: apps/web/src/pages/shell/create-delete-dialogs.tsx
 msgid "Clearing…"
 msgstr "正在清空…"
+
+#. placeholder {0}: approvalText(approval.control)
+#: apps/web/src/pages/shell/point-ask/point-live.tsx
+msgid "Click {0}?"
+msgstr ""
 
 #: apps/mobile/components/integrations/mcp-oauth-client-setup.tsx
 #: apps/web/src/components/integrations/McpDefaultClientsSettings.tsx
@@ -3894,6 +3919,12 @@ msgstr "撰寫郵件"
 msgid "Computer"
 msgstr "電腦"
 
+#: apps/mobile/app/(settings)/space.tsx
+#: apps/web/src/pages/settings/SpaceBrowserSetting.tsx
+#: packages/i18n/src/computer-usage.ts
+msgid "Computer browser"
+msgstr ""
+
 #: apps/web/src/pages/shell/computers/use-computer-controls.tsx
 #: packages/i18n/src/computer-preview.ts
 msgid "Computer failed to boot"
@@ -3943,12 +3974,13 @@ msgstr "電腦規格"
 
 #: apps/mobile/app/(settings)/models.tsx
 #: apps/web/src/pages/model-settings/ModelSettingsOverlay.tsx
+msgid "Computer-use"
+msgstr ""
+
+#: apps/mobile/app/(settings)/models.tsx
+#: apps/web/src/pages/model-settings/ModelSettingsOverlay.tsx
 msgid "Computer-use model"
 msgstr "電腦操作模型"
-
-#: apps/web/src/pages/model-settings/ModelSettingsOverlay.tsx
-msgid "Computer-use model…"
-msgstr "電腦操作模型…"
 
 #: apps/mobile/app/(settings)/_layout.tsx
 #: apps/mobile/app/(settings)/account.tsx
@@ -3967,10 +3999,6 @@ msgstr "電腦已可使用。請重新載入或開啟機器人以繼續。"
 #: apps/web/src/components/computers/ComputersUnavailableHint.tsx
 msgid "Computers are off on this server."
 msgstr "此伺服器未開啟電腦。"
-
-#: apps/web/src/pages/model-settings/models-in-use.tsx
-msgid "Configured models"
-msgstr "已設定的模型"
 
 #: apps/web/src/pages/settings/SharedNotesSettings.tsx
 #: apps/web/src/pages/space/KnowledgeSection.tsx
@@ -4180,6 +4208,10 @@ msgstr "正在連線日曆…"
 msgid "Connecting shares calendar access with the meeting service. You choose which meetings your bot joins."
 msgstr "連線後，會議服務將取得日曆存取權。由你選擇機器人加入哪些會議。"
 
+#: apps/web/src/pages/shell/point-ask/point-live.tsx
+msgid "Connecting to {app}…"
+msgstr ""
+
 #: packages/i18n/src/computer-preview.ts
 msgid "Connecting to the screen…"
 msgstr "正在連線至畫面…"
@@ -4303,6 +4335,10 @@ msgstr "透過通行金鑰繼續"
 msgid "Control"
 msgstr "Ctrl"
 
+#: apps/web/src/pages/shell/point-ask/point-live.tsx
+msgid "Controlling {app}"
+msgstr ""
+
 #: apps/mobile/app/(settings)/messaging.tsx
 #: apps/mobile/app/bot-settings.tsx
 #: apps/web/src/pages/settings/MessagingSettingsPanel.tsx
@@ -4339,7 +4375,7 @@ msgstr "為了儲存與回想脈絡，會傳送對話、名稱、記憶、搜尋
 #: apps/web/src/components/spaces/InviteDialog.tsx
 #: apps/web/src/components/vault/BotEmailAddresses.tsx
 #: apps/web/src/components/vault/VaultItemDetail.tsx
-#: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
+#: apps/web/src/pages/routines/routine-editor/inbound-key-rows.tsx
 #: apps/web/src/pages/shell/bots/agent-import.tsx
 #: apps/web/src/pages/shell/chat/message-cards.tsx
 #: apps/web/src/pages/shell/chat/message-hover-actions.tsx
@@ -4379,7 +4415,7 @@ msgid "Copy {address}"
 msgstr "複製 {address}"
 
 #: apps/mobile/app/(settings)/vault.tsx
-#: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
+#: apps/web/src/pages/routines/routine-editor/inbound-key-rows.tsx
 msgid "Copy {label}"
 msgstr "複製 {label}"
 
@@ -4548,6 +4584,11 @@ msgstr "無法取消邀請"
 msgid "Could not change"
 msgstr "無法變更"
 
+#: apps/mobile/app/(settings)/space.tsx
+#: apps/web/src/pages/settings/SpaceBrowserSetting.tsx
+msgid "Could not change browser"
+msgstr ""
+
 #: apps/mobile/components/computers/computer-size-row.tsx
 #: apps/web/src/components/computers/CloudComputerSizes.tsx
 msgid "Could not change computer size"
@@ -4656,6 +4697,10 @@ msgstr "無法連接此供應商"
 msgid "Could not connect this voice provider"
 msgstr "無法連接此語音供應商"
 
+#: apps/mobile/lib/calls/live-voice-client.ts
+msgid "Could not connect to live voice."
+msgstr ""
+
 #: apps/mobile/app/computer.tsx
 #: apps/web/src/pages/shell/computers/use-computer-controls.tsx
 #: apps/web/src/pages/shell/computers/use-computer.tsx
@@ -4689,6 +4734,7 @@ msgstr "無法連線。請從你的 MCP 用戶端重新開始。"
 #: apps/web/src/components/settings/ApiKeysSettings.tsx
 #: apps/web/src/components/settings/TrustedLinkSitesSettings.tsx
 #: apps/web/src/lib/auth/account-security.ts
+#: apps/web/src/lib/auth/browser-sign-in.ts
 #: apps/web/src/lib/auth/sso-flow.ts
 #: apps/web/src/pages/auth/Auth.tsx
 #: apps/web/src/pages/auth/Redeem.tsx
@@ -5146,6 +5192,10 @@ msgstr "無法載入記憶"
 #: apps/web/src/pages/model-settings/use-model-settings.ts
 msgid "Could not load model settings"
 msgstr "無法載入模型設定"
+
+#: apps/web/src/pages/onboarding/model-step.tsx
+msgid "Could not load models."
+msgstr ""
 
 #: apps/web/src/components/integrations/McpDefaultClientsSettings.tsx
 msgid "Could not load OAuth clients"
@@ -5835,6 +5885,10 @@ msgstr "無法朗讀"
 msgid "Could not speak that."
 msgstr "無法朗讀。"
 
+#: apps/mobile/lib/calls/live-voice-client.ts
+msgid "Could not start live voice audio."
+msgstr ""
+
 #: apps/mobile/app/(settings)/mcp-server.tsx
 #: apps/mobile/components/integrations/use-connection-actions.ts
 msgid "Could not start MCP OAuth"
@@ -6029,6 +6083,10 @@ msgstr "無法驗證電腦設定（{failureMessage}）。請修復連線後再�
 msgid "Could not verify local CLI"
 msgstr "無法驗證本機 CLI"
 
+#: apps/mobile/lib/calls/live-voice-client.ts
+msgid "Could not verify voice consent."
+msgstr ""
+
 #: apps/mobile/app/(settings)/app-icon.tsx
 #: apps/web/src/pages/settings/AppIconPicker.tsx
 msgid "Couldn't change the app icon"
@@ -6126,6 +6184,10 @@ msgstr "無法傳送回覆"
 #: apps/web/src/pages/shell/bots/custom-avatars-option.tsx
 msgid "Couldn't start generating avatars"
 msgstr "無法開始產生頭像"
+
+#: apps/web/src/pages/shell/point-ask/point-live.tsx
+msgid "Couldn’t start live control. Check Voice settings and try again."
+msgstr ""
 
 #: apps/mobile/app/computer.tsx
 msgid "Couldn't start the computer"
@@ -6545,6 +6607,7 @@ msgstr "已拒絕"
 #: apps/web/src/pages/model-settings/role-model-picker.tsx
 #: apps/web/src/pages/plugins/tool-permissions.tsx
 #: apps/web/src/pages/settings/VoiceSettingsOverlay.tsx
+#: packages/i18n/src/computer-usage.ts
 msgid "Default"
 msgstr "預設"
 
@@ -8255,7 +8318,7 @@ msgstr "有附件"
 
 #: apps/mobile/components/integrations/mcp-header-group.tsx
 #: apps/web/src/pages/integrations/McpServerAccountForm.tsx
-#: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
+#: apps/web/src/pages/routines/routine-editor/inbound-key-rows.tsx
 msgid "Header"
 msgstr "標頭"
 
@@ -8363,7 +8426,7 @@ msgstr "隱藏 {label}"
 msgid "Hide chats"
 msgstr "隱藏聊天"
 
-#: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
+#: apps/web/src/pages/routines/routine-editor/inbound-key-rows.tsx
 msgid "Hide key"
 msgstr "隱藏金鑰"
 
@@ -8537,8 +8600,10 @@ msgstr "如果聽到了，說明語音已就緒。"
 msgid "Ignore"
 msgstr "忽略"
 
+#: apps/mobile/app/(settings)/models.tsx
 #: apps/mobile/components/thread/message-bubble.tsx
 #: apps/mobile/components/thread/thread-pins.ts
+#: apps/web/src/pages/model-settings/ModelSettingsOverlay.tsx
 #: apps/web/src/pages/shell/chat/message-pins.tsx
 msgid "Image"
 msgstr "圖片"
@@ -9235,6 +9300,10 @@ msgstr "聆聽中"
 msgid "Listening…"
 msgstr "聆聽中…"
 
+#: apps/web/src/pages/shell/point-ask/point-live.tsx
+msgid "Live"
+msgstr ""
+
 #: apps/web/src/pages/space/Board.tsx
 msgid "Live task updates are unavailable."
 msgstr "無法使用任務即時更新。"
@@ -9242,6 +9311,14 @@ msgstr "無法使用任務即時更新。"
 #: apps/mobile/app/(settings)/general.tsx
 msgid "Live update settings"
 msgstr "即時更新設定"
+
+#: apps/mobile/lib/calls/live-voice-client.ts
+msgid "Live voice audio is unavailable on this device."
+msgstr ""
+
+#: apps/mobile/lib/calls/live-voice-client.ts
+msgid "Live voice connection lost."
+msgstr ""
 
 #: apps/mobile/app/(settings)/general.tsx
 msgid "Live working status"
@@ -10106,6 +10183,11 @@ msgid "More apps"
 msgstr "更多應用程式"
 
 #: apps/mobile/app/(settings)/models.tsx
+#: apps/web/src/pages/model-settings/ModelSettingsOverlay.tsx
+msgid "More models"
+msgstr ""
+
+#: apps/mobile/app/(settings)/models.tsx
 #: apps/web/src/pages/onboarding/model-step.tsx
 msgid "More providers"
 msgstr "更多供應商"
@@ -10151,6 +10233,7 @@ msgstr "上移"
 
 #: apps/mobile/components/calls/CallCard.tsx
 #: apps/web/src/components/call/CallCard.tsx
+#: apps/web/src/pages/shell/point-ask/point-live.tsx
 msgid "Mute"
 msgstr "靜音"
 
@@ -10854,12 +10937,14 @@ msgstr "無"
 #: apps/mobile/app/(settings)/billing.tsx
 #: apps/mobile/app/(settings)/spending-limit.tsx
 #: apps/mobile/components/cards/ToolQuestionCard.tsx
+#: apps/mobile/components/models/media-model-settings.tsx
 #: apps/mobile/components/settings/spending-limit-row.tsx
 #: apps/mobile/components/vault/vault-item-editor.tsx
 #: apps/mobile/lib/collections/crm-sheets.tsx
 #: apps/web/src/components/billing/SpendingLimitSettings.tsx
 #: apps/web/src/components/messages/ToolQuestionCard.tsx
 #: apps/web/src/components/vault/VaultItemEditor.tsx
+#: apps/web/src/pages/model-settings/media-model-settings.tsx
 #: packages/i18n/src/routine-approval.ts
 msgid "None"
 msgstr "無"
@@ -12612,7 +12697,6 @@ msgstr "重新導向 URI"
 #: apps/mobile/app/board.tsx
 #: apps/web/src/App.tsx
 #: apps/web/src/components/ErrorBoundary.tsx
-#: apps/web/src/pages/model-settings/models-in-use.tsx
 msgid "Refresh"
 msgstr "重新整理"
 
@@ -12716,6 +12800,7 @@ msgstr "遠端 MCP 伺服器"
 #: apps/mobile/app/server.tsx
 #: apps/mobile/app/space-members.tsx
 #: apps/mobile/components/integrations/integration-detail.tsx
+#: apps/mobile/components/models/media-model-settings.tsx
 #: apps/mobile/components/models/model-role-settings.tsx
 #: apps/mobile/components/vault/credential-provider-sheets.tsx
 #: apps/mobile/components/vault/login-fields-editor.tsx
@@ -12729,6 +12814,7 @@ msgstr "遠端 MCP 伺服器"
 #: apps/web/src/components/vault/LoginFieldsInput.tsx
 #: apps/web/src/components/vault/VaultItemDetail.tsx
 #: apps/web/src/pages/integrations/McpServerForm.tsx
+#: apps/web/src/pages/model-settings/media-model-settings.tsx
 #: apps/web/src/pages/model-settings/ModelRoleSettings.tsx
 #: apps/web/src/pages/plugins/connector-detail.tsx
 #: apps/web/src/pages/plugins/manage-view.tsx
@@ -13001,6 +13087,12 @@ msgstr "替換 API 金鑰"
 #: apps/web/src/pages/shell/composer/composer-error.tsx
 msgid "Replace key"
 msgstr "替換金鑰"
+
+#. placeholder {0}: approvalText(approval.control)
+#. placeholder {1}: approvalText(approval.value)
+#: apps/web/src/pages/shell/point-ask/point-live.tsx
+msgid "Replace the contents of {0} with “{1}”?"
+msgstr ""
 
 #. placeholder {0}: block.replaces.origin
 #. placeholder {0}: initial.replacedSite
@@ -13278,6 +13370,7 @@ msgstr "恢復通知"
 #: apps/web/src/pages/plugins/PluginSubmissionsPanel.tsx
 #: apps/web/src/pages/settings/MemorySettingsOverlay.tsx
 #: apps/web/src/pages/settings/OrganizationModelsSettings.tsx
+#: apps/web/src/pages/settings/SpaceBrowserSetting.tsx
 #: apps/web/src/pages/settings/SpaceSettingOverrides.tsx
 #: apps/web/src/pages/shell/bots/instruction-settings.tsx
 msgid "Retry"
@@ -13518,6 +13611,8 @@ msgid "Same as {botName}"
 msgstr "與 {botName} 相同"
 
 #: apps/mobile/app/(settings)/models.tsx
+#: apps/mobile/components/models/media-model-settings.tsx
+#: apps/web/src/pages/model-settings/media-model-settings.tsx
 #: apps/web/src/pages/model-settings/ModelSettingsOverlay.tsx
 msgid "Same as main model"
 msgstr "與主模型相同"
@@ -13908,7 +14003,7 @@ msgstr "搜尋：{0}"
 msgid "Searching…"
 msgstr "正在搜尋…"
 
-#: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
+#: apps/web/src/pages/routines/routine-editor/inbound-key-rows.tsx
 msgid "Secret"
 msgstr "密鑰"
 
@@ -14425,7 +14520,7 @@ msgstr "在選單列中顯示"
 msgid "Show in the tray menu"
 msgstr "在系統匣選單中顯示"
 
-#: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
+#: apps/web/src/pages/routines/routine-editor/inbound-key-rows.tsx
 msgid "Show key"
 msgstr "顯示金鑰"
 
@@ -15086,6 +15181,7 @@ msgstr "庫存不明"
 #: apps/web/src/pages/routines/RoutineList.tsx
 #: apps/web/src/pages/shell/composer/composer-parts.tsx
 #: apps/web/src/pages/shell/computers/computer-overlay.tsx
+#: apps/web/src/pages/shell/point-ask/point-live.tsx
 msgid "Stop"
 msgstr "停止"
 
@@ -16471,6 +16567,10 @@ msgstr "類型"
 msgid "Type {name} to confirm"
 msgstr "輸入 {name} 以確認"
 
+#: apps/web/src/pages/shell/point-ask/point-live.tsx
+msgid "Type a request"
+msgstr ""
+
 #: apps/web/src/components/teach/TeachRecordingChrome.tsx
 msgid "Type without recording"
 msgstr "輸入文字但不記錄內容"
@@ -16520,6 +16620,7 @@ msgstr "未列出的模型"
 
 #: apps/mobile/components/calls/CallCard.tsx
 #: apps/web/src/components/call/CallCard.tsx
+#: apps/web/src/pages/shell/point-ask/point-live.tsx
 msgid "Unmute"
 msgstr "取消靜音"
 
@@ -16737,7 +16838,7 @@ msgstr "上傳"
 msgid "Urgent"
 msgstr "緊急"
 
-#: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
+#: apps/web/src/pages/routines/routine-editor/inbound-key-rows.tsx
 msgid "URL"
 msgstr "網址"
 
@@ -17025,6 +17126,11 @@ msgstr "版本"
 #: apps/web/src/pages/routines/routine-editor/trigger-cards.tsx
 msgid "Via {0}"
 msgstr "透過 {0}"
+
+#: apps/mobile/app/(settings)/models.tsx
+#: apps/web/src/pages/model-settings/ModelSettingsOverlay.tsx
+msgid "Video"
+msgstr ""
 
 #: apps/mobile/components/models/media-model-settings.tsx
 #: apps/web/src/pages/model-settings/media-model-settings.tsx
